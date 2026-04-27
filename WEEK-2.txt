@@ -1,0 +1,12 @@
+while True:
+    print("1.Add Score 2.View 3.Exit")
+    ch = int(input())
+    if ch == 1:
+        s = int(input())
+        print("Score Added:", s)
+    elif ch == 2:
+        print("Viewing Scores")
+    elif ch == 3:
+        break
+    else:
+        print("Invalid")

@@ -1,0 +1,9 @@
+name = input()
+score = int(input())
+total = int(input())
+percentage = (score / total) * 100
+print("Name:", name)
+print("Score:", score)
+print("Total:", total)
+print("Percentage:", percentage)
+print("Result Generated")

@@ -1,0 +1,13 @@
+class User:
+    def __init__(self, name):
+        self.name = name
+
+class Student(User):
+    def __init__(self, name, score):
+        super().__init__(name)
+        self.score = score
+    def display(self):
+        print(self.name, self.score)
+
+s = Student("A", 75)
+s.display()

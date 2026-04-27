@@ -1,0 +1,10 @@
+def add_score(lst, val):
+    lst.append(val)
+def display(lst):
+    for i in lst:
+        print(i)
+data = []
+add_score(data, 10)
+add_score(data, 20)
+display(data)
+print(len(data))

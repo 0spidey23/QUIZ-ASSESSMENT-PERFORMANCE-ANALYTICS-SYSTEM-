@@ -1,0 +1,11 @@
+scores = []
+for i in range(3):
+    s = int(input())
+    scores.append(s)
+for x in scores:
+    print(x)
+key = int(input())
+if key in scores:
+    print("Found")
+else:
+    print("Not Found")

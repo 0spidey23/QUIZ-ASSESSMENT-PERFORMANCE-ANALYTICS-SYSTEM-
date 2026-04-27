@@ -1,0 +1,9 @@
+students = {}
+for i in range(2):
+    name = input()
+    score = int(input())
+    students[name] = score
+for k,v in students.items():
+    print(k, v)
+key = input()
+print(students.get(key, "Not Found"))
