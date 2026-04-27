@@ -1,0 +1,7 @@
+import numpy as np
+scores = np.array([10,20,30,40])
+print(np.mean(scores))
+print(np.max(scores))
+print(np.min(scores))
+print(np.sum(scores))
+print(scores * 2)

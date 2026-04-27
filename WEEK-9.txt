@@ -1,0 +1,9 @@
+try:
+    s = int(input())
+    if s < 0:
+        raise ValueError
+    print("Score:", s)
+except:
+    print("Invalid Input")
+finally:
+    print("Done")

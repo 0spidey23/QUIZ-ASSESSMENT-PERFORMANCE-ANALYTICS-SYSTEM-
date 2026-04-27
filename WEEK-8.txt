@@ -1,0 +1,8 @@
+import json
+data = {"A":80,"B":90}
+with open("data.json","w") as f:
+    json.dump(data,f)
+with open("data.json","r") as f:
+    d = json.load(f)
+for k,v in d.items():
+    print(k,v)

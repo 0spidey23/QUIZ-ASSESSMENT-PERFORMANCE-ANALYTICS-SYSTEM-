@@ -1,0 +1,7 @@
+import pandas as pd
+data = {"Name":["A","B","C"],"Score":[80,90,70]}
+df = pd.DataFrame(data)
+print(df)
+print(df["Score"].mean())
+print(df[df["Score"]>75])
+print(df.describe())

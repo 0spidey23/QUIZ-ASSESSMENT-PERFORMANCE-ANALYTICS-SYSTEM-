@@ -1,0 +1,8 @@
+import matplotlib.pyplot as plt
+scores = [10,20,30,40]
+names = ["A","B","C","D"]
+plt.bar(names, scores)
+plt.xlabel("Students")
+plt.ylabel("Scores")
+plt.title("Performance")
+plt.show()
